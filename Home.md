@@ -27,7 +27,3 @@ While you can use just about any text editor to edit OMORI's dialogue and plugin
 ## SPRITE EDITING
 
 Any digital art software will work for this. You can use [Medibang](https://medibangpaint.com/en/) for free for all purposes, but [Aseprite](https://www.aseprite.org/) is a good paid option for pixel sprites/tilesets.
-
-# RESOURCES
-
-This will be updated as I continue work on the wiki.
