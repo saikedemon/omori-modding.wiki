@@ -8,7 +8,7 @@ Having OMORI is a given, but in case you forgot you can get it [here](https://st
 
 ## MOD LOADER
 
-Get Oneloader, the mod loader [here](https://github.com/rphsoftware/OneLoader/releases)! **This is required to package and install mods.** Learn how to install here.
+Get Oneloader, the mod loader [here](https://github.com/rphsoftware/OneLoader/releases)! **This is required to create and install mods.** Learn how to install here.
 
 # OPTIONAL TOOLS
 
