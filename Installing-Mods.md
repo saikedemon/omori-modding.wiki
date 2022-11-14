@@ -8,7 +8,7 @@ If you install or create mods often, I recommend pinning the OMORI folder to Qui
 
 ### Installing Oneloader
 
-Next you will have to download and extract OneLoader to the OMORI folder (if you see the "www" folder there, you are in the right place.) The download can be found here, scroll down to find the release zip (the current version's filename is Oneloader-1.4). After downloading, extract the zip to the OMORI folder. When it asks to overwrite files, click "Yes to All". The gif below highlights the extraction process.
+Next you will have to download and extract OneLoader to the OMORI folder (if you see the "www" folder there, you are in the right place.) The download can be found [here](https://github.com/rphsoftware/OneLoader/releases), scroll down to find the release zip (the current version's filename is Oneloader-1.4). After downloading, extract the zip to the OMORI folder. When it asks to overwrite files, click "Yes to All". The gif below highlights the extraction process.
 
 ![](https://im2.ezgif.com/tmp/ezgif-2-8daceecf08.gif)
 
