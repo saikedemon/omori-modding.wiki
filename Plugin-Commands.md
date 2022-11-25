@@ -1,6 +1,9 @@
 This page will document important Plugin Commands used in OMORI, and their functions. These can be used by selecting the Plugin Command option in the Rpgmaker event block, and then typing in the commands below.
 **USAGE OF THESE COMMANDS REQUIRES RPGMAKER MV**
 
+![plugin](https://user-images.githubusercontent.com/87251065/204021804-74aa7d1d-8054-426e-84f8-8979893a9991.PNG)
+
+
 ## Dialogue
 
 **NOTE: Dialogue in OMORI is stored in yaml files in the languages folder, and are organized by message numbers (usually). A template yaml can be found in the decrypted game files or here if you are struggling to figure it out**
