@@ -10,6 +10,7 @@ EXAMPLE: "ShowMessage dw_boss_rush.message_1" will show the message "message_1" 
 
 AddChoice file.messageId Label- This will add a choice with the text of the selected message, and jumping to the Label "Label" when selected.
 EXAMPLE: AddChoice XX_GENERAL.message_4 Label1 will add a choice displaying the text "YES", jumping to the label "Label1" when selected.
+
 **NOTE: Labels are another option in rpgmaker's event block menu. I would advise familiarizing yourself with how they work before attempting usage of this command and the ShowChoices command below.**
 
 ShowChoices [AMOUNT]- This will show choices that were created using the AddChoice command, up to a set amount. This is needed to make the choices selectable. The amount starts from 0 and goes up.
