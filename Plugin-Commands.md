@@ -6,7 +6,7 @@ This page will document important Plugin Commands used in OMORI, and their funct
 
 ## Dialogue
 
-**NOTE: Dialogue in OMORI is stored in yaml files in the languages folder, and are organized by message numbers (usually). A template yaml can be found in the decrypted game files or here if you are struggling to figure it out**
+**NOTE: Dialogue in OMORI is stored in yaml files in the languages folder, and are organized by message numbers (usually). A template yaml can be found in the decrypted game files or [here](https://github.com/saikedemon/omori-modding/blob/main/00_template.yaml) if you are struggling to figure it out**
 
 ShowMessage file.messageId- This will display a dialogue box with the selected message.
 EXAMPLE: "ShowMessage dw_boss_rush.message_1" will show the message "message_1" in the dw_boss_rush.yaml file.
