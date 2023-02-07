@@ -1,6 +1,6 @@
 ## Decrypting Game Assets
 
-To decrypt the the game and get a clean repository of all of the raw assets, first you must have Oneloader installed on your copy of the game.
+To decrypt the the game and get a clean repository of all of the raw assets, first you must have [Oneloader](https://github.com/rphsoftware/OneLoader/releases) installed on your copy of the game.
 
 Open the game and go to the options menu. You should see a new tab labeled "Mods"! An image showing the tab is seen below.
 
@@ -20,6 +20,6 @@ Opening the game in RPGMAKER MV is as simple as opening the project file found i
 
 ## Packaging Mods
 
-After editing the game's data and assets from the "www_decrypt_xxxxxx" or "www_playtest_xxxxxx" folder, you can package your mod into a zip for use by running BundleTool. The application should walk you through the process.
+After editing the game's data and assets from the "www_decrypt_xxxxxx" or "www_playtest_xxxxxx" folder, you can package your mod into a zip for use by running [Bundletool](https://mods.one/mod/bt). The application should walk you through the process.
 
 
