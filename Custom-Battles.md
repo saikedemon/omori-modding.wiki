@@ -128,23 +128,29 @@ Loop
 
 <FallOnDeath>
 ```
-`**<TransformBaseID: xx>**`- Please replace the number with the ID (number to the left of the entry) of your own enemy's **neutral version**. This applies even to the different emotion variants.
+`<TransformBaseID: xx>`- Please replace the number with the ID (number to the left of the entry) of your own enemy's **neutral version**. This applies even to the different emotion variants.
 
-`**<Static Level:x>**`- I forget what this does. If I find an explanation for it, I will update this line!
+`<Static Level:x>`- I forget what this does. If I find an explanation for it, I will update this line!
 
-`**<AI Level: xx>**`- This determines how often the enemy will follow the actions in <AI Priority>, percentage based. Lower numbers means a more random enemy, and vice versa.
+`<AI Level: xx>`- This determines how often the enemy will follow the actions in <`AI Priority>`, percentage based. Lower numbers means a more random enemy, and vice versa.
 
-`**<AI Priority>, </AI Priority>**`- This is where the actual enemy AI and skills go. Rather than explain everything that can happen here myself, I will instead link the explanation from yanfly, found [here](http://www.yanfly.moe/wiki/Battle_A.I._Core_(YEP)).
+`<AI Priority>, </AI Priority>`- This is where the actual enemy AI and skills go. Rather than explain everything that can happen here myself, I will instead link the explanation from yanfly, found [here](http://www.yanfly.moe/wiki/Battle_A.I._Core_(YEP)).
 
-`**<Sideview Battler: x>**`- Determines the sprite used, based on sheets found in img/sv_actors, following the naming scheme of "!battle_x".
+`<Sideview Battler: x>`- Determines the sprite used, based on sheets found in img/sv_actors, following the naming scheme of "!battle_x".
 
-`**<Sideview Battler Frames: x>**`- Determines how many frames of animation the enemy has. You will most likely keep this at 4 unless you know what you're doing.
+`<Sideview Battler Frames: x>`- Determines how many frames of animation the enemy has. You will most likely keep this at 4 unless you know what you're doing.
 
-`**<Sideview Battler Speed: x>**`- Determines the animation speed. Normally set to 12.
+`<Sideview Battler Speed: x>`- Determines the animation speed. Normally set to 12.
 
-`**<Sideview Battler Size: x, x>**`- Determines the size of your sprites. This is based on the width and height of a **single frame** of the spritesheet.
+`<Sideview Battler Size: x, x>`- Determines the size of your sprites. This is based on the width and height of a **single frame** of the spritesheet.
 NOTE: I'll get to the other lines on that section once I have a better understanding of them.
 
-`**<Sideview Battler Motion>, </Sideview Battler Motion>**`- This is complicated, so I highly recommend just copying this over. Note that you will have to change all the values that are "0" to different numbers for the emotion variations:
+`<Sideview Battler Motion>, </Sideview Battler Motion>`- This is complicated, so I highly recommend just copying this over. Note that you will have to change all the values that are "0" to different numbers for the emotion variations:
 Happy is set to 5, Sad is set to 3, and Angry is set to 4.
 
+## Creating a Custom Battle
+
+With a new enemy created, they can now be used in custom battles. First you must create an entry in the "Troops" tab for the enemy, or a group of enemies, to be fought. This does not need anything special and can be done the same way it's normally done in Rpgmaker.
+To start the battle, you need to create a new event using the "Battle Processing" block. From there you can select the troop you wish to battle!
+
+Note: Omori's battles normally have a transition before them. These transitions are activated through Common Events. The same can also be said for basic post-battle functions! I would highly recommend using both of these events in your battle events.
