@@ -39,6 +39,11 @@ Any digital art software will work for this. You can use [Medibang](https://medi
 
 [RPGMAKER MV Script Calls](https://docs.google.com/spreadsheets/d/1-Oa0cRGpjC8L5JO8vdMwOaYMKO75dtfKDOetnvh7OHs/edit#gid=1514267595)- A handy spreadsheet containing script calls for RPGMAKER MV.
 
+[Omori Script Tricks](https://docs.google.com/document/d/1ORpl6Ykxtm-_K2ak3GsH5nATyF7BjraQv6p8Q607FPQ/edit)- Contains some Omori-specific script calls, goes hand in hand with the RPG Maker MV document.
+
+[RPG Maker MV Forums](https://forums.rpgmakerweb.com/index.php?forums/rpg-maker-mv-support.129/)- A support forum for everything RPG Maker related.
+
 [Omori Data Archive](https://goats.dev/omori/maps.html)- An archive containing every map, dialogue, variable, and switch in the game.
 
 [Omori Utilities](https://github.com/rphsoftware/omori-utils)- Contains several handy plugins for adding or fixing minor things in your mods.
+
