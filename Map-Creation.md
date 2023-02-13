@@ -53,3 +53,17 @@ Tilesets in Tiled will appear toward the right side of the screen. You can click
 The different tilesets will appear as tabs that can be selected toward the top of the menu. They can be added for use in your own map by opening the tileset or a map that uses it on a seperate tab or by going to `Map>Add External Tileset...` and selecting the tileset from there. All of Omori's tilesets are found in the "maps" folder and are named according to their use.
 ### Terrains
 Terrains are complex tile patterns that are automated for ease of use. You can access Omori's terrains by opening `TerrainTiles.json` on a seperate tab. To use them, you go to the bottom right side of the screen and switch the tab from Tilesets to Terrains. You can select the terrain that you want and then click and drag on the map, "blocking in" the shapes. Terrains make placing commonly used cliffs and walls incredibly easy so it's recommended to use them for this purpose.
+## In RPG Maker MV
+RPG Maker MV is where you can change things such as the map's music, background, and most importantly, the events on the map, including flavor text. Note that the Tiled map will not appear on the software normally, so most maps will appear almost invisible. All of the tiles on the map should correspond to that specific tile on the Tiled map, for example, The tile (26,5) on the Tiled map will be the same one as (26,5) on the RPG Maker map. This is important to keep in mind when trying to position an event for flavor text, or put an NPC on top of a specific object such as a chair. 
+### Showing Tiled Maps in RPG Maker
+If you're struggling to grasp the connection between Tiled and RPG Maker you can export the tiled map as an image by setting the zoom in Tiled to 150% at the bottom right, then going to `File>Export As Image...`. Save the image to `img/parallaxes`, only checking the specific options shown on the image below. 
+
+![tiledexport](https://user-images.githubusercontent.com/87251065/218526243-09fd0cb4-4105-442d-a9b4-6f445fc7864b.PNG)
+
+You will now be able to change the parallax to the Tiled map on RPG Maker's map settings menu, which can be accessed by either right clicking the target map or by hitting the space key with the map selected. The map should now appear, making Event placement significantly easier!
+### Event editing
+To create a new event or edit an existing one, double click on any of the tiles in RPG Maker. Events will appear as tiles with thick white borders, and can be selected by left or right clicking on them. They can even be copied, cut, and pasted when selected using the `CTRL+C`, `CTRL+X`, and `CTRL+V` commands, respectively. For reference, here is what the menu should look like when you create or edit and event.
+
+![eventmenu](https://user-images.githubusercontent.com/87251065/218528498-b91c41da-2a78-4d2f-a128-118515980857.PNG)
+
+A detailed guide on what can be done in RPG Maker's event menu will be created later. For now, I would recommend going onto YouTube for tutorials on RPG Maker MV's event system!
