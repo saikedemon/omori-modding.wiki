@@ -136,7 +136,9 @@ Loop
 
 `<AI Priority>, </AI Priority>`- This is where the actual enemy AI and skills go. Rather than explain everything that can happen here myself, I will instead link the explanation from yanfly, found [here](http://www.yanfly.moe/wiki/Battle_A.I._Core_(YEP)).
 
-`<Sideview Battler: x>`- Determines the sprite used, based on sheets found in img/sv_actors, following the naming scheme of "!battle_x".
+`<Sideview Battler: x>`- Determines the sprite used, based on sheets found in the `img/sv_actors` folder, following the naming scheme of "!battle_x". For example, Sweetheart's sprite is `!battle_sweetheart.png`. 
+
+**NOTE: The filename of the sprite in this folder must also have a corresponding sprite of the same name (in this case, `!battle_sweetheart.png`) in the `img/enemies` folder!**
 
 `<Sideview Battler Frames: x>`- Determines how many frames of animation the enemy has. You will most likely keep this at 4 unless you know what you're doing.
 
@@ -153,4 +155,4 @@ Happy is set to 5, Sad is set to 3, and Angry is set to 4.
 With a new enemy created, they can now be used in custom battles. First you must create an entry in the "Troops" tab for the enemy, or a group of enemies, to be fought. This does not need anything special and can be done the same way it's normally done in Rpgmaker.
 To start the battle, you need to create a new event using the "Battle Processing" block. From there you can select the troop you wish to battle!
 
-Note: Omori's battles normally have a transition before them. These transitions are activated through Common Events. The same can also be said for basic post-battle functions! I would highly recommend using both of these events in your battle events.
+Omori's battles normally have a transition before them. These transitions are activated through Common Events. The same can also be said for basic post-battle functions! I would highly recommend using both of these events in your battle events.
