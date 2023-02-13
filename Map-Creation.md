@@ -35,3 +35,21 @@ Now you have to make the Tiled map file. If you don't do this, the map will not 
 
 Open Tiled. A template file for maps can be found in the game's maps folder, titled `map00_Template_32x32.json`. It is highly recommended to use this file as a base for your own map, but if you're interested in learning how to create the maps from scratch a Youtube tutorial can be found [here](https://www.youtube.com/watch?v=jsTH5DHw-g0). To use the file as a base, open it then go to 
 `File>Save As...` at the top left menu. You will want the save the map as map[id], in the maps folder. For example, using the map in the previously shown image, the map's name would be `map516.json`. It is important that you save the map in the maps folder and not the data folder. The data folder contains the map data from RPG Maker and not Tiled!
+
+The template map comes with layers and properties already prepared for you. They're even labeled! All you have to do to use it now is resize the map, which you can do by going to `Map>Resize Map...` on the top left menu. You should change the width and height to the one of your own map's. Again following the previous image example, the width and height would both be 40.
+
+# Map and Data Editing
+
+## In Tiled
+Tiling/Map editing in Tiled is rather simple, but you're confused on the basics, you can find a YouTube guide here. Here's just some core things to remember:
+### Layers
+Like in any editing program, layers higher up on the list in Tiled will appear overtop of the lower layers. In addition, there are three extra layer levels! 
+Layers labeled `GROUND` will appear below the player character, layers labeled `SAME AS CHARACTER` will appear on the same level as the player character and above the ground layers, and layers labeled with `ABOVE ALL` will appear above the player character and all other layers. (It's important to note that usually level objects such as chairs and tables are actually put on the ground layer, but with collision tiles on top to prevent character movement through them)
+###  Collision
+There is a tile based collision system in Tiled that Omori uses, using the tileset `TileCollision_32x32.json` found in the "maps" folder. If the tileset doesn't appear in the tilesets tab, then open the file in a separate tab and it should appear. The tiles for collision must be put on the `COLLISION` layer or else they won't work! The layer isn't visible in game so don't worry.
+The red tile in the tileset, found at the top left is for spaces that can't be passed through in any direction. This will be your go-to for most collision purposes. The tiles with arrows on them indicate the directions in which the tiles can be passed through. Any side that has a dot on them is still impassable, though.
+### Tilesets
+Tilesets in Tiled will appear toward the right side of the screen. You can click on one tile to select it for placement, or click and drag to select a whole section of tiles at one time. This is especially useful for placing objects more than one tile in length, such as buildings and tables.
+The different tilesets will appear as tabs that can be selected toward the top of the menu. They can be added for use in your own map by opening the tileset or a map that uses it on a seperate tab or by going to `Map>Add External Tileset...` and selecting the tileset from there. All of Omori's tilesets are found in the "maps" folder and are named according to their use.
+### Terrains
+Terrains are complex tile patterns that are automated for ease of use. You can access Omori's terrains by opening `TerrainTiles.json` on a seperate tab. To use them, you go to the bottom right side of the screen and switch the tab from Tilesets to Terrains. You can select the terrain that you want and then click and drag on the map, "blocking in" the shapes. Terrains make placing commonly used cliffs and walls incredibly easy so it's recommended to use them for this purpose.
