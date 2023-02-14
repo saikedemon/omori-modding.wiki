@@ -50,9 +50,34 @@ There is a tile based collision system in Tiled that Omori uses, using the tiles
 The red tile in the tileset, found at the top left is for spaces that can't be passed through in any direction. This will be your go-to for most collision purposes. The tiles with arrows on them indicate the directions in which the tiles can be passed through. Any side that has a dot on them is still impassable, though.
 ### Tilesets
 Tilesets in Tiled will appear toward the right side of the screen. You can click on one tile to select it for placement, or click and drag to select a whole section of tiles at one time. This is especially useful for placing objects more than one tile in length, such as buildings and tables.
-The different tilesets will appear as tabs that can be selected toward the top of the menu. They can be added for use in your own map by opening the tileset or a map that uses it on a seperate tab or by going to `Map>Add External Tileset...` and selecting the tileset from there. All of Omori's tilesets are found in the "maps" folder and are named according to their use.
+The different tilesets will appear as tabs that can be selected toward the top of the menu. They can be added for use in your own map by opening the tileset or a map that uses it on a separate tab or by going to `Map>Add External Tileset...` and selecting the tileset from there. All of Omori's tilesets are found in the "maps" folder and are named according to their use.
 ### Terrains
 Terrains are complex tile patterns that are automated for ease of use. You can access Omori's terrains by opening `TerrainTiles.json` on a seperate tab. To use them, you go to the bottom right side of the screen and switch the tab from Tilesets to Terrains. You can select the terrain that you want and then click and drag on the map, "blocking in" the shapes. Terrains make placing commonly used cliffs and walls incredibly easy so it's recommended to use them for this purpose.
+## Tiled Levels
+Using Tiled you can make certain layers visible based on where the player has been, for instance a bridge, that can appear above the player if they walk under it, or appear below the player if they walk above it. Tiled levels use a minimum of 5 new layers to your map, and therefore is a little complicated to setup.    
+With that being said, lets start with the layers that will transition to a different level, this is done with `To Level - X` layers, as seen here:    
+![image](https://user-images.githubusercontent.com/104705517/218759587-662237b7-43cd-4f6c-babe-c1c3a12315ba.png)    
+While the name of the layer itself doesn't matter, the properties of the layer do, adding a string property onto a layer and typing in `level` specifies what level this layer is, and by itself the level property doesn't do much. Going back to our `To Level` layer, we want to not only add a `level` property, but also another string property `toLevel` after which we want to set a value to them, for `To Level - 0` (which will sent the player to level 0 when they walk those tiles) we want to set its properties like so:    
+![image](https://user-images.githubusercontent.com/104705517/218760874-2d696616-c235-48ec-a95f-0ff239eccdf7.png)    
+And on `To Level - 1` we want the opposite values for the properties:    
+![image](https://user-images.githubusercontent.com/104705517/218761387-e8b9bd5a-41e9-496e-afb8-51f222c02ee4.png)    
+So now tiles placed on `To Level - 0` will sent the player to level 0, while tiles on `To Level - 1` will sent them to level 1, for reference any layer without a `level` property is level 0.    
+So now that we have the ability to get the player onto a different level, we need to setup something to actually change in the map, lets use the bridge example once more, first we want to make a new above all layer that is on level 0, after adding in the `priority` and `zIndex` properties we want to also add `level` of 0 and `hideOnLevel` of 1, `hideOnLevel`, as the name suggests, hides this layer when the player is on the specified level, in this case that being 1. Here is a example as to how this should look:    
+![image](https://user-images.githubusercontent.com/104705517/218763241-33fd3605-b842-4161-b5d5-765a10cf9266.png)    
+![image](https://user-images.githubusercontent.com/104705517/218763272-faf700ae-675a-4e79-a7e5-37689a016af0.png)    
+On this layer we created, we want to place a bridge (or whatever it is you want to appear above the player when they are on level 0), after which, we want to duplicate this layer and flip the `level` and `hideOnLevel`, alongside changing its name and `priority` and `zIndex` properties accordingly, like so:    
+![image](https://user-images.githubusercontent.com/104705517/218764135-ea32183d-7c80-4ea2-a6fd-f27c2ef75dcf.png)    
+![image](https://user-images.githubusercontent.com/104705517/218764186-11969d8c-d67c-4d6e-a46e-4d48e3280120.png)    
+Now this ground layer will appear when the player is on level 1 while hiding the above all layer.   
+With that we have one more layer to create, a extra collision layer, it is recommended to save this until the map is completely done and do collision last, we need to modify the existing collision layer like so:    
+![image](https://user-images.githubusercontent.com/104705517/218764926-3eda90bf-ba1e-489d-b0b2-c6d48a883ce3.png)    
+![image](https://user-images.githubusercontent.com/104705517/218764944-8ef1746d-bf6b-4b08-b9a5-a9849b23d28d.png)    
+this collision will be active when the player is on level 0 (when they enter the map, this collision will be used), duplicate this layer and flip the `hideOnLevel` and `level` properties like so:    
+![image](https://user-images.githubusercontent.com/104705517/218765159-4d037b1f-dab6-439b-b368-b323ca176a70.png)    
+![image](https://user-images.githubusercontent.com/104705517/218765186-af4eca5a-ae0a-499d-9de7-f765ac1f3d3f.png)    
+This new level 1 collision layer is where we need to set the collision for when the player is able to walk onto the bridge. When the player is on level 0 and enters the map, they should be able to walk under the bridge no issues, but when we want the player to walk on top of the bridge, we obviously don't want the player to be able to walk off the bridge, so you need to change this level 1 collision layer to account for that.    
+    
+Only other thing to mention is that regions need to be level'd also, using the same properties `level` and `hideOnLevel`.
 ## In RPG Maker MV
 RPG Maker MV is where you can change things such as the map's music, background, and most importantly, the events on the map, including flavor text. Note that the Tiled map will not appear on the software normally, so most maps will appear almost invisible. All of the tiles on the map should correspond to that specific tile on the Tiled map, for example, The tile (26,5) on the Tiled map will be the same one as (26,5) on the RPG Maker map. This is important to keep in mind when trying to position an event for flavor text, or put an NPC on top of a specific object such as a chair. 
 ### Showing Tiled Maps in RPG Maker
