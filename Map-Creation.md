@@ -55,6 +55,7 @@ The different tilesets will appear as tabs that can be selected toward the top o
 Terrains are complex tile patterns that are automated for ease of use. You can access Omori's terrains by opening `TerrainTiles.json` on a seperate tab. To use them, you go to the bottom right side of the screen and switch the tab from Tilesets to Terrains. You can select the terrain that you want and then click and drag on the map, "blocking in" the shapes. Terrains make placing commonly used cliffs and walls incredibly easy so it's recommended to use them for this purpose.
 ## Tiled Levels
 Using Tiled you can make certain layers visible based on where the player has been, for instance a bridge, that can appear above the player if they walk under it, or appear below the player if they walk above it. Tiled levels use a minimum of 5 new layers to your map, and therefore is a little complicated to setup.    
+### To Level layers
 With that being said, lets start with the layers that will transition to a different level, this is done with `To Level - X` layers, as seen here:    
 ![image](https://user-images.githubusercontent.com/104705517/218759587-662237b7-43cd-4f6c-babe-c1c3a12315ba.png)    
 While the name of the layer itself doesn't matter, the properties of the layer do, adding a string property onto a layer and typing in `level` specifies what level this layer is, and by itself the level property doesn't do much. Going back to our `To Level` layer, we want to not only add a `level` property, but also another string property `toLevel` after which we want to set a value to them, for `To Level - 0` (which will sent the player to level 0 when they walk those tiles) we want to set its properties like so:    
@@ -62,6 +63,7 @@ While the name of the layer itself doesn't matter, the properties of the layer d
 And on `To Level - 1` we want the opposite values for the properties:    
 ![image](https://user-images.githubusercontent.com/104705517/218761387-e8b9bd5a-41e9-496e-afb8-51f222c02ee4.png)    
 So now tiles placed on `To Level - 0` will sent the player to level 0, while tiles on `To Level - 1` will sent them to level 1, for reference any layer without a `level` property is level 0.    
+### `level` and `hideOnLevel` properties
 So now that we have the ability to get the player onto a different level, we need to setup something to actually change in the map, lets use the bridge example once more, first we want to make a new above all layer that is on level 0, after adding in the `priority` and `zIndex` properties we want to also add `level` of 0 and `hideOnLevel` of 1, `hideOnLevel`, as the name suggests, hides this layer when the player is on the specified level, in this case that being 1. Here is a example as to how this should look:    
 ![image](https://user-images.githubusercontent.com/104705517/218763241-33fd3605-b842-4161-b5d5-765a10cf9266.png)    
 ![image](https://user-images.githubusercontent.com/104705517/218763272-faf700ae-675a-4e79-a7e5-37689a016af0.png)    
@@ -69,6 +71,7 @@ On this layer we created, we want to place a bridge (or whatever it is you want 
 ![image](https://user-images.githubusercontent.com/104705517/218764135-ea32183d-7c80-4ea2-a6fd-f27c2ef75dcf.png)    
 ![image](https://user-images.githubusercontent.com/104705517/218764186-11969d8c-d67c-4d6e-a46e-4d48e3280120.png)    
 Now this ground layer will appear when the player is on level 1 while hiding the above all layer.   
+### Collision Layer
 With that we have one more layer to create, a extra collision layer, it is recommended to save this until the map is completely done and do collision last, we need to modify the existing collision layer like so:    
 ![image](https://user-images.githubusercontent.com/104705517/218764926-3eda90bf-ba1e-489d-b0b2-c6d48a883ce3.png)    
 ![image](https://user-images.githubusercontent.com/104705517/218764944-8ef1746d-bf6b-4b08-b9a5-a9849b23d28d.png)    
