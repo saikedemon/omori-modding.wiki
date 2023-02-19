@@ -33,6 +33,8 @@ Any digital art software will work for this. You can use [Medibang](https://medi
 
 # Additional Resources
 
+[Omori Community Discord Server](https://discord.gg/28KyGYvHCG)- A discord server to discuss OMORI and mod content, as well as ask for support on mod-related issues.
+
 [The Omori Modding Masterdoc](https://docs.google.com/document/d/15UAzmwPaECVOfprx5xpaTPKrtwF69kSa2etuP6EqkaU/edit?usp=sharing)- A document containing information on creating mods. Less organized than the wiki but at the moment contains more info.
 
 [Omori Text Formatting Guide](https://github.com/Gilbert142/gomori/wiki/Text-Formatting)- Contains and explains all of the commands used in Omori's dialogue/yaml files.
